@@ -1,5 +1,7 @@
 # Project Portfolio Analysis – SQL & Power BI
 
+https://github.com/user-attachments/assets/6e40c3e4-64ea-4de4-971e-067f188eb373
+
 An end-to-end analysis of a digital marketing agency's project portfolio: 80 projects across 3 purchase orders (POs).
 It tracks budget use, profitability, cost overruns and on-time delivery, using Excel, SQL and Power BI.
 
